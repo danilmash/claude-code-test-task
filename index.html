@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiet Rituals — Премиальный чай</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div class="header__inner">
+        <div class="header__brand">
+          <h1 class="header__logo">Quiet Rituals</h1>
+          <p class="header__tagline">Премиальный чай для осознанных моментов</p>
+        </div>
+        <nav class="header__nav" aria-label="Основная навигация">
+          <a href="#catalog" class="header__link">Каталог</a>
+          <a href="#" class="header__link">О нас</a>
+          <a href="#" class="header__link">Доставка</a>
+          <button class="header__cart" type="button" aria-label="Корзина: 0 товаров">
+            Корзина
+            <span class="header__cart-count">0</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <section class="catalog" id="catalog">
+      <div class="catalog__header">
+        <h2 class="catalog__title">Коллекция</h2>
+        <p class="catalog__subtitle">Листовой чай из лучших садов Китая и Японии</p>
+      </div>
+
+      <div class="catalog__filters" role="group" aria-label="Фильтры по категории">
+        <button class="filter filter--active" type="button">Все</button>
+        <button class="filter" type="button">Улун</button>
+        <button class="filter" type="button">Зелёный</button>
+        <button class="filter" type="button">Чёрный</button>
+        <button class="filter" type="button">Пуэр</button>
+        <button class="filter" type="button">Белый</button>
+      </div>
+
+      <div class="catalog__grid">
+
+        <article class="card">
+          <div class="card__visual card__visual--dahongpao" aria-hidden="true">
+            <div class="card__visual-leaf"></div>
+            <div class="card__visual-steam"></div>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Улун</span>
+            <h3 class="card__title">Да Хун Пао</h3>
+            <p class="card__desc">Легендарный утёсный улун с глубоким обжаренным характером, нотами карамели и долгим минеральным послевкусием.</p>
+            <div class="card__footer">
+              <div class="card__price">
+                <span class="card__price-value">2 480 &#8381;</span>
+                <span class="card__price-unit">/ 50 г</span>
+              </div>
+              <button class="card__btn" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__visual card__visual--gyokuro" aria-hidden="true">
+            <div class="card__visual-leaf"></div>
+            <div class="card__visual-steam"></div>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Зелёный</span>
+            <h3 class="card__title">Гёкуро</h3>
+            <p class="card__desc">Затенённый японский чай высшего класса. Сладкий умами, аромат свежей зелени и шелковистая текстура.</p>
+            <div class="card__footer">
+              <div class="card__price">
+                <span class="card__price-value">3 150 &#8381;</span>
+                <span class="card__price-unit">/ 50 г</span>
+              </div>
+              <button class="card__btn" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__visual card__visual--lapsang" aria-hidden="true">
+            <div class="card__visual-leaf"></div>
+            <div class="card__visual-steam"></div>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Чёрный</span>
+            <h3 class="card__title">Лапсанг Сушонг</h3>
+            <p class="card__desc">Копчёный чёрный чай из Фуцзяни. Дымный аромат сосновых углей, плотный вкус с нотами сухофруктов.</p>
+            <div class="card__footer">
+              <div class="card__price">
+                <span class="card__price-value">1 780 &#8381;</span>
+                <span class="card__price-unit">/ 50 г</span>
+              </div>
+              <button class="card__btn" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__visual card__visual--tieguanyin" aria-hidden="true">
+            <div class="card__visual-leaf"></div>
+            <div class="card__visual-steam"></div>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Улун</span>
+            <h3 class="card__title">Те Гуань Инь</h3>
+            <p class="card__desc">Светлый улун с цветочным ароматом орхидеи. Лёгкий, освежающий вкус и нежное сливочное послевкусие.</p>
+            <div class="card__footer">
+              <div class="card__price">
+                <span class="card__price-value">1 950 &#8381;</span>
+                <span class="card__price-unit">/ 50 г</span>
+              </div>
+              <button class="card__btn" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__visual card__visual--sencha" aria-hidden="true">
+            <div class="card__visual-leaf"></div>
+            <div class="card__visual-steam"></div>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Зелёный</span>
+            <h3 class="card__title">Сенча Асамуши</h3>
+            <p class="card__desc">Классическая японская сенча лёгкой пропарки. Яркий травянистый вкус, лёгкая терпкость и чистое послевкусие.</p>
+            <div class="card__footer">
+              <div class="card__price">
+                <span class="card__price-value">1 320 &#8381;</span>
+                <span class="card__price-unit">/ 50 г</span>
+              </div>
+              <button class="card__btn" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__visual card__visual--puer" aria-hidden="true">
+            <div class="card__visual-leaf"></div>
+            <div class="card__visual-steam"></div>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Пуэр</span>
+            <h3 class="card__title">Шу Пуэр 2012</h3>
+            <p class="card__desc">Выдержанный ферментированный пуэр. Густой землистый вкус с нотами чернослива и ореховой сладостью.</p>
+            <div class="card__footer">
+              <div class="card__price">
+                <span class="card__price-value">2 890 &#8381;</span>
+                <span class="card__price-unit">/ 100 г</span>
+              </div>
+              <button class="card__btn" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__visual card__visual--jasmine" aria-hidden="true">
+            <div class="card__visual-leaf"></div>
+            <div class="card__visual-steam"></div>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Зелёный</span>
+            <h3 class="card__title">Жасминовый Дракон</h3>
+            <p class="card__desc">Скрученные жемчужины зелёного чая, ароматизированные свежим жасмином. Нежный цветочный вкус и сладкий аромат.</p>
+            <div class="card__footer">
+              <div class="card__price">
+                <span class="card__price-value">1 640 &#8381;</span>
+                <span class="card__price-unit">/ 50 г</span>
+              </div>
+              <button class="card__btn" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__visual card__visual--baimudan" aria-hidden="true">
+            <div class="card__visual-leaf"></div>
+            <div class="card__visual-steam"></div>
+          </div>
+          <div class="card__body">
+            <span class="card__category">Белый</span>
+            <h3 class="card__title">Бай Му Дань</h3>
+            <p class="card__desc">Белый пион — нежнейший белый чай с медовым ароматом, лёгким фруктовым вкусом и освежающим финишем.</p>
+            <div class="card__footer">
+              <div class="card__price">
+                <span class="card__price-value">2 210 &#8381;</span>
+                <span class="card__price-unit">/ 50 г</span>
+              </div>
+              <button class="card__btn" type="button">В корзину</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+</body>
+</html>
