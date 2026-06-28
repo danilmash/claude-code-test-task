@@ -243,7 +243,7 @@ body {
 /* ===== Grid ===== */
 .catalog__grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
 
@@ -503,6 +503,10 @@ body {
 
 /* Tablet: <=1024px */
 @media (max-width: 1024px) {
+  .catalog__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
 
   .catalog {
     padding-top: 44px;
@@ -518,11 +522,6 @@ body {
 @media (max-width: 768px) {
   :root {
     --page-px: 16px;
-  }
-  
-  .catalog__grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
   }
 
   .header {
@@ -563,13 +562,20 @@ body {
     margin-bottom: 32px;
   }
 
+  .card__visual {
+    height: 150px;
+  }
+}
+
+/* Small tablet: <=576px */
+@media (max-width: 576px) {
   .catalog__grid {
     grid-template-columns: 1fr;
-    gap: 18px;
+    gap: 16px;
   }
 
   .card__visual {
-    height: 150px;
+    height: 140px;
   }
 }
 
